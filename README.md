@@ -83,13 +83,20 @@ Meu foco está nos processos que sustentam a operação: dados, gestão e automa
 
 <img src="./assets/divider.svg" width="1000" height="32" alt="">
 
-<h2>Contribuições</h2>
+<h2>Atividade técnica</h2>
 
+<p>Histórico de contribuições e atualizações públicas no GitHub.</p>
+
+<a href="https://github.com/lisnildo?tab=overview">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake.svg" width="1000" alt="Histórico de contribuições de Lisnildo no GitHub em uma animação. O gráfico completo também está disponível no perfil.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/activity-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/activity-mobile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img src="./assets/activity-dark.svg" width="1200" alt="Painel de atividade de Lisnildo: contribuições e pull requests públicos dos últimos 90 dias, repositórios públicos e atualizações recentes. A data dos dados aparece no painel.">
 </picture>
+</a>
+
+<p><sub>Atualização diária · Dados do GitHub · <a href="https://github.com/lisnildo?tab=overview">Ver atividade completa</a></sub></p>
 
 <br>
 <br>

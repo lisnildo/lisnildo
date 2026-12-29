@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="664" viewBox="0 0 1200 664" role="img" aria-labelledby="title description">
+<title id="title">Atividade de lisnildo no GitHub</title>
+<desc id="description">211 contribuições e 0 pull requests públicos nos últimos 90 dias; 2 repositórios públicos, incluindo forks. Atualizado em 29 dez 2026 UTC. Primeira e última semanas podem ser parciais.</desc>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#147c91"/><stop offset="1" stop-color="#4665b0"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2697b3" stop-opacity=".22"/><stop offset="1" stop-color="#2697b3" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Arial,sans-serif}
+.trace{stroke-dasharray:1800;stroke-dashoffset:0;animation:draw 1.8s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1800}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+</style>
+<rect x="1" y="1" width="1198" height="662" rx="20" fill="#f8fbff" stroke="#c9d8e7"/>
+<text x="48" y="46" font-size="18" fill="#147c91" letter-spacing="2" font-weight="600">ATIVIDADE NO GITHUB</text>
+<text x="1152" y="46" font-size="16" fill="#52677e" text-anchor="end">Atualizado em 29 dez 2026 · UTC</text>
+<text x="48" y="92" font-size="27" fill="#192c45" font-weight="600">Histórico de contribuições e atualizações.</text>
+<text x="48" y="176" font-size="52" fill="#147c91"  font-weight="650">211</text><text x="48" y="210" font-size="19" fill="#192c45" >Contribuições</text><text x="48" y="236" font-size="15" fill="#52677e" >últimos 90 dias</text><path d="M396 134v104" stroke="#c9d8e7"/><text x="416" y="176" font-size="52" fill="#4665b0"  font-weight="650">0</text><text x="416" y="210" font-size="19" fill="#192c45" >PRs públicos</text><text x="416" y="236" font-size="15" fill="#52677e" >últimos 90 dias</text><path d="M764 134v104" stroke="#c9d8e7"/><text x="784" y="176" font-size="52" fill="#192c45"  font-weight="650">2</text><text x="784" y="210" font-size="19" fill="#192c45" >Repositórios</text><text x="784" y="236" font-size="15" fill="#52677e" >públicos · inclui forks</text>
+<text x="48" y="282" font-size="21" fill="#192c45" font-weight="600">Contribuições por semana</text>
+<text x="1152" y="282" font-size="16" fill="#52677e" text-anchor="end">01 out — 29 dez 2026 · 90 dias</text>
+<path d="M88 318h1064" stroke="#e0e9f2" stroke-dasharray="4 7"/><text x="72" y="324" font-size="15" fill="#52677e" text-anchor="end">62</text><path d="M88 392h1064" stroke="#e0e9f2" stroke-dasharray="4 7"/><text x="72" y="398" font-size="15" fill="#52677e" text-anchor="end">31</text><path d="M88 466h1064" stroke="#e0e9f2" stroke-dasharray="4 7"/><text x="72" y="472" font-size="15" fill="#52677e" text-anchor="end">0</text>
+<path d="M88.00 466.00 L169.85 454.06 L251.69 444.52 L333.54 427.81 L415.38 463.61 L497.23 446.90 L579.08 463.61 L660.92 370.52 L742.77 318.00 L824.62 363.35 L906.46 423.03 L988.31 456.45 L1070.15 466.00 L1152.00 456.45 L1152.00 466 L88 466 Z" fill="url(#area)"/>
+<path class="trace" d="M88.00 466.00 L169.85 454.06 L251.69 444.52 L333.54 427.81 L415.38 463.61 L497.23 446.90 L579.08 463.61 L660.92 370.52 L742.77 318.00 L824.62 363.35 L906.46 423.03 L988.31 456.45 L1070.15 466.00 L1152.00 456.45" stroke="url(#accent)" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="88.00" cy="466.00" r="3.5" fill="#147c91"><title>01 out a 04 out: 0 contribuições</title></circle><circle cx="169.85" cy="454.06" r="3.5" fill="#147c91"><title>05 out a 11 out: 5 contribuições</title></circle><circle cx="251.69" cy="444.52" r="3.5" fill="#147c91"><title>12 out a 18 out: 9 contribuições</title></circle><circle cx="333.54" cy="427.81" r="3.5" fill="#147c91"><title>19 out a 25 out: 16 contribuições</title></circle><circle cx="415.38" cy="463.61" r="3.5" fill="#147c91"><title>26 out a 01 nov: 1 contribuições</title></circle><circle cx="497.23" cy="446.90" r="3.5" fill="#147c91"><title>02 nov a 08 nov: 8 contribuições</title></circle><circle cx="579.08" cy="463.61" r="3.5" fill="#147c91"><title>09 nov a 15 nov: 1 contribuições</title></circle><circle cx="660.92" cy="370.52" r="3.5" fill="#147c91"><title>16 nov a 22 nov: 40 contribuições</title></circle><circle cx="742.77" cy="318.00" r="3.5" fill="#147c91"><title>23 nov a 29 nov: 62 contribuições</title></circle><circle cx="824.62" cy="363.35" r="3.5" fill="#147c91"><title>30 nov a 06 dez: 43 contribuições</title></circle><circle cx="906.46" cy="423.03" r="3.5" fill="#147c91"><title>07 dez a 13 dez: 18 contribuições</title></circle><circle cx="988.31" cy="456.45" r="3.5" fill="#147c91"><title>14 dez a 20 dez: 4 contribuições</title></circle><circle cx="1070.15" cy="466.00" r="3.5" fill="#147c91"><title>21 dez a 27 dez: 0 contribuições</title></circle><circle cx="1152.00" cy="456.45" r="3.5" fill="#147c91"><title>28 dez a 29 dez: 4 contribuições</title></circle>
+<text x="88" y="498" font-size="15" fill="#52677e" text-anchor="start">01 out</text><text x="579.0769230769231" y="498" font-size="15" fill="#52677e" text-anchor="middle">09 nov</text><text x="1152" y="498" font-size="15" fill="#52677e" text-anchor="end">29 dez</text>
+
+<path d="M48 516H1152" stroke="#c9d8e7"/>
+<text x="48" y="548" font-size="20" fill="#192c45" font-weight="600">Últimas atualizações públicas</text>
+<text x="48" y="588" font-size="18" fill="#192c45" >lisnildo/lisnildo</text><text x="1152" y="588" font-size="16" fill="#52677e" text-anchor="end">29 dez 2026</text><text x="48" y="620" font-size="18" fill="#192c45" >lisnildo/rathena</text><text x="1152" y="620" font-size="16" fill="#52677e" text-anchor="end">27 nov 2026</text>
+<text x="48" y="644" font-size="15" fill="#52677e" >Fonte: GitHub · atualização diária</text>
+<text x="1152" y="644" font-size="15" fill="#52677e" text-anchor="end">Semanas das extremidades podem ser parciais.</text>
+</svg>
