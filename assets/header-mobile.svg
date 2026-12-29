@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="470" viewBox="0 0 700 470" role="img" aria-labelledby="title desc">
+  <title id="title">Lisnildo — Engenharia de Software</title>
+  <desc id="desc">Apresentação centralizada em azul e ciano. Sistemas, integrações e automação.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111e"/><stop offset="1" stop-color="#101e32"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#51deec"/><stop offset=".6" stop-color="#508cff"/><stop offset="1" stop-color="#a59afb"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#67abdc" stroke-opacity=".07"/></pattern>
+  </defs>
+  <style>text{font-family:'Segoe UI',Arial,sans-serif}</style>
+  <rect x="1" y="1" width="698" height="468" rx="22" fill="url(#bg)" stroke="#273c54"/>
+  <rect x="1" y="1" width="698" height="468" rx="22" fill="url(#grid)"/>
+  <path d="M48 1H652" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="none" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M300 94L350 69L400 94L350 119ZM300 112L350 137L400 112M300 130L350 155L400 130"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="350" y="206" fill="#91b9d3" font-size="23" letter-spacing="4">ENGENHARIA DE SOFTWARE</text>
+    <text x="345" y="303" fill="#f2f7ff" font-size="94" font-weight="700" letter-spacing="-4">LISNILDO</text>
+    <text x="350" y="359" fill="#c7d9eb" font-size="27">Sistemas. Integrações. Automação.</text>
+    <text x="350" y="423" fill="#72d8ea" font-size="23">Web · SaaS · Inteligência Artificial</text>
+  </g>
+</svg>

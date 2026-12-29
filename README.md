@@ -1,66 +1,105 @@
-# LISNILDO
+<div align="center">
 
-## Software engineering for complex operations
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="1200" alt="Lisnildo — Engenharia de Software. Sistemas, integrações e automação.">
+</picture>
 
-Construo sistemas digitais para transformar processos complexos em operações mais claras, rápidas e escaláveis.
+<br>
+<br>
 
-Atuo na interseção entre **engenharia de software, inteligência artificial e automação** — da definição da arquitetura à entrega de produtos em produção.
+<h2>Da arquitetura ao software em produção.</h2>
 
-[lisnildo.com.br](https://lisnildo.com.br) · [LinkedIn](https://www.linkedin.com/in/lisnildo) · [contato@lisnildo.com.br](mailto:contato@lisnildo.com.br)
+<p>
+Desenvolvo sistemas web, plataformas SaaS e integrações com inteligência artificial.<br>
+Meu foco está nos processos que sustentam a operação: dados, gestão e automação.
+</p>
 
----
+<br>
 
-## Perfil
+<p>
+<a href="https://lisnildo.com.br"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-12283E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=65DCEB" height="32" alt="Visitar meu portfólio"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/lisnildo"><img src="https://img.shields.io/badge/LINKEDIN-18314F?style=for-the-badge&amp;logoColor=FFFFFF" height="32" alt="Meu perfil no LinkedIn"></a>
+&nbsp;
+<a href="mailto:contato@lisnildo.com.br"><img src="https://img.shields.io/badge/CONTATO-12353E?style=for-the-badge&amp;logo=gmail&amp;logoColor=65DCEB" height="32" alt="Enviar um e-mail"></a>
+</p>
 
-Sou engenheiro de software orientado a produto. Meu trabalho combina visão de negócio, arquitetura sólida e execução pragmática para criar soluções que continuam funcionando quando a operação cresce.
+<br>
+<br>
 
-Tenho experiência na construção de:
+<img src="./assets/divider.svg" width="1000" height="32" alt="">
 
-- plataformas SaaS para gestão corporativa;
-- sistemas financeiros e automações de análise;
-- integrações com inteligência artificial;
-- produtos web completos, do discovery à produção;
-- soluções digitais para organizações públicas.
+<h2>Áreas de atuação</h2>
 
-## Áreas de atuação
+<p>Software conectado às necessidades de quem usa.</p>
 
-| Domínio | O que entrego |
-| --- | --- |
-| **Produto & SaaS** | Sistemas de gestão, fluxos operacionais, painéis e produtos digitais escaláveis. |
-| **Automação & IA** | Integrações, agentes, classificação de dados e redução de trabalho manual. |
-| **Fintech & Trading** | Automação financeira, gestão de risco e sistemas para MetaTrader 5. |
-| **Setor público** | Modernização de processos e sistemas integrados para prefeituras e secretarias. |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>Produto &amp; SaaS</h3>
+<p>Plataformas de gestão, painéis e fluxos de trabalho para operações corporativas.</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>Automação &amp; IA</h3>
+<p>Integrações entre sistemas, processamento de dados e automação de tarefas.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>Sistemas financeiros</h3>
+<p>Análise de dados, gestão de risco e desenvolvimento de robôs para MetaTrader 5.</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>Gestão pública</h3>
+<p>Sistemas integrados para organizar processos de prefeituras e secretarias.</p>
+</td>
+</tr>
+</table>
 
-## Stack
+<br>
 
-**Linguagens e desenvolvimento**
+<img src="./assets/divider.svg" width="1000" height="32" alt="">
 
-TypeScript · JavaScript · Python · HTML · CSS · SQL
+<h2>Tecnologias</h2>
 
-**Aplicações e dados**
+<p><strong>Aplicações</strong></p>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&amp;theme=dark" height="48" alt="TypeScript, JavaScript, React, Next.js e Tailwind CSS">
+<p><sub>TypeScript · JavaScript · React · Next.js · Tailwind CSS</sub></p>
 
-React · Next.js · Node.js · Tailwind · Supabase · PostgreSQL
+<br>
 
-**Infraestrutura e entrega**
+<p><strong>Backend &amp; dados</strong></p>
+<img src="https://skillicons.dev/icons?i=nodejs,python,postgres,supabase&amp;theme=dark" height="48" alt="Node.js, Python, PostgreSQL e Supabase">
+<p><sub>Node.js · Python · PostgreSQL · Supabase</sub></p>
 
-Docker · AWS · Git · GitHub · Linux · Postman
+<br>
 
-## Princípios de engenharia
+<p><strong>Infraestrutura</strong></p>
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,git,github&amp;theme=dark" height="48" alt="Docker, AWS, Linux, Git e GitHub">
+<p><sub>Docker · AWS · Linux · Git · GitHub</sub></p>
 
-- Clareza antes de complexidade.
-- Arquitetura que acompanha o crescimento do produto.
-- Segurança e observabilidade desde o início.
-- Interfaces rápidas, acessíveis e fáceis de operar.
-- Automação aplicada onde ela gera resultado real.
+<br>
 
----
+<img src="./assets/divider.svg" width="1000" height="32" alt="">
 
-## GitHub
+<h2>Contribuições</h2>
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com?user=lisnildo&theme=dark&background=0D1117&ring=00FF99&fire=00FF99&currStreakNum=00FF99&sideNums=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9&stroke=00000000&hide_border=true&locale=pt_BR)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/lisnildo/lisnildo/refs/heads/output/github-contribution-grid-snake.svg" width="1000" alt="Histórico de contribuições de Lisnildo no GitHub em uma animação. O gráfico completo também está disponível no perfil.">
+</picture>
 
-![Contribuições](https://raw.githubusercontent.com/lisnildo/lisnildo/output/github-contribution-grid-snake-dark.svg)
+<br>
+<br>
 
----
+<h3>Vamos conversar sobre o seu próximo sistema.</h3>
 
-Disponível para conversas sobre produtos digitais, arquitetura de software e projetos que exigem execução de verdade.
+<p>
+<a href="https://lisnildo.com.br">lisnildo.com.br</a>
+&nbsp; · &nbsp;
+<a href="mailto:contato@lisnildo.com.br">contato@lisnildo.com.br</a>
+</p>
+
+</div>
